@@ -23,17 +23,6 @@
   },
   {
     "enabled": true,
-    "id": "wiki-activity-[[网易云音乐联动第三期|]]-1114",
-    "type": "activity",
-    "title": "【活动】[[网易云音乐联动 第三期|]]",
-    "start": "2026-11-14T04:00:00.000Z",
-    "end": "2026-11-27T04:00:00.000Z",
-    "source": "wiki",
-    "wikiUrl": "https://wiki.biligame.com/sky/活动日历",
-    "_source": "wiki"
-  },
-  {
-    "enabled": true,
     "id": "wiki-activity-2026年时装节-1203",
     "type": "activity",
     "title": "【活动】时装节",
