@@ -1,32 +1,10 @@
 {
  "schema": 1,
- "generated_at": "2026-11-30T22:46:28Z",
- "fetched_day": "2026-12-01",
- "today_date": "2026-12-01",
- "tomorrow_date": "2026-12-02",
+ "generated_at": "2026-12-02T09:03:12Z",
+ "fetched_day": "2026-12-02",
+ "today_date": "2026-12-02",
+ "tomorrow_date": "2026-12-03",
  "today": [
-  {
-   "date": "2026-12-01",
-   "quest_id": "lightseeker3_rain_rainforest",
-   "quest_cn": "在荧光森林捕捉浮动的光点"
-  },
-  {
-   "date": "2026-12-01",
-   "quest_id": "rescue_a_manta_from_darkstone",
-   "quest_cn": "拯救一只被黑暗藤蔓困住的遥鲲"
-  },
-  {
-   "date": "2026-12-01",
-   "quest_id": "sit_at_a_bench_with_a_stranger",
-   "quest_cn": "和陌生人一起坐在长凳上"
-  },
-  {
-   "date": "2026-12-01",
-   "quest_id": "spirit_hidenseek1",
-   "quest_cn": "找到歉意伐木工"
-  }
- ],
- "tomorrow": [
   {
    "date": "2026-12-02",
    "quest_id": "fetchlight_water",
@@ -46,6 +24,28 @@
    "date": "2026-12-02",
    "quest_id": "world_quest_sunset_village_bearhug",
    "quest_cn": "前往霞谷-圆梦村，重温熊抱雪人的回忆"
+  }
+ ],
+ "tomorrow": [
+  {
+   "date": "2026-12-03",
+   "quest_id": "meditate_dusk_crabfields",
+   "quest_cn": "在黑水港湾的沉船上冥想"
+  },
+  {
+   "date": "2026-12-03",
+   "quest_id": "wave_at_a_player",
+   "quest_cn": "向一位玩家招手"
+  },
+  {
+   "date": "2026-12-03",
+   "quest_id": "bow_at_a_player",
+   "quest_cn": "向一位玩家鞠躬"
+  },
+  {
+   "date": "2026-12-03",
+   "quest_id": "world_quest_dusk_brave",
+   "quest_cn": "前往暮土-巨兽荒原，重温无畏士兵的回忆"
   }
  ],
  "raw_count": 8
