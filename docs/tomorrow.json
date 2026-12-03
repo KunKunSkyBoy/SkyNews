@@ -1,32 +1,10 @@
 {
  "schema": 1,
- "generated_at": "2026-12-02T09:03:12Z",
- "fetched_day": "2026-12-02",
- "today_date": "2026-12-02",
- "tomorrow_date": "2026-12-03",
+ "generated_at": "2026-12-03T11:22:09Z",
+ "fetched_day": "2026-12-03",
+ "today_date": "2026-12-03",
+ "tomorrow_date": "2026-12-04",
  "today": [
-  {
-   "date": "2026-12-02",
-   "quest_id": "fetchlight_water",
-   "quest_cn": "收集蓝色光芒"
-  },
-  {
-   "date": "2026-12-02",
-   "quest_id": "pick_up_1_crab",
-   "quest_cn": "拾起一只螃蟹"
-  },
-  {
-   "date": "2026-12-02",
-   "quest_id": "melt_10_darkstones",
-   "quest_cn": "净化10株黑暗植物"
-  },
-  {
-   "date": "2026-12-02",
-   "quest_id": "world_quest_sunset_village_bearhug",
-   "quest_cn": "前往霞谷-圆梦村，重温熊抱雪人的回忆"
-  }
- ],
- "tomorrow": [
   {
    "date": "2026-12-03",
    "quest_id": "meditate_dusk_crabfields",
@@ -46,6 +24,28 @@
    "date": "2026-12-03",
    "quest_id": "world_quest_dusk_brave",
    "quest_cn": "前往暮土-巨兽荒原，重温无畏士兵的回忆"
+  }
+ ],
+ "tomorrow": [
+  {
+   "date": "2026-12-04",
+   "quest_id": "receive_a_gift",
+   "quest_cn": "接受一位朋友的礼物"
+  },
+  {
+   "date": "2026-12-04",
+   "quest_id": "melt_10_darkstones",
+   "quest_cn": "净化10株黑暗植物"
+  },
+  {
+   "date": "2026-12-04",
+   "quest_id": "make_a_new_acquaintance",
+   "quest_cn": "点亮一位玩家"
+  },
+  {
+   "date": "2026-12-04",
+   "quest_id": "world_quest_night_float",
+   "quest_cn": "前往禁阁-四层，重温冥想大师的回忆"
   }
  ],
  "raw_count": 8
