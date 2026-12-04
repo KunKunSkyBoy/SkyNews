@@ -1,32 +1,10 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T11:22:09Z",
- "fetched_day": "2026-12-03",
- "today_date": "2026-12-03",
- "tomorrow_date": "2026-12-04",
+ "generated_at": "2026-12-04T07:22:01Z",
+ "fetched_day": "2026-12-04",
+ "today_date": "2026-12-04",
+ "tomorrow_date": "2026-12-05",
  "today": [
-  {
-   "date": "2026-12-03",
-   "quest_id": "meditate_dusk_crabfields",
-   "quest_cn": "在黑水港湾的沉船上冥想"
-  },
-  {
-   "date": "2026-12-03",
-   "quest_id": "wave_at_a_player",
-   "quest_cn": "向一位玩家招手"
-  },
-  {
-   "date": "2026-12-03",
-   "quest_id": "bow_at_a_player",
-   "quest_cn": "向一位玩家鞠躬"
-  },
-  {
-   "date": "2026-12-03",
-   "quest_id": "world_quest_dusk_brave",
-   "quest_cn": "前往暮土-巨兽荒原，重温无畏士兵的回忆"
-  }
- ],
- "tomorrow": [
   {
    "date": "2026-12-04",
    "quest_id": "receive_a_gift",
@@ -46,6 +24,28 @@
    "date": "2026-12-04",
    "quest_id": "world_quest_night_float",
    "quest_cn": "前往禁阁-四层，重温冥想大师的回忆"
+  }
+ ],
+ "tomorrow": [
+  {
+   "date": "2026-12-05",
+   "quest_id": "meditate_prairie_nestkeeper",
+   "quest_cn": "在云顶浮石上冥想"
+  },
+  {
+   "date": "2026-12-05",
+   "quest_id": "shoute_at_5_crabs",
+   "quest_cn": "掀翻5只螃蟹"
+  },
+  {
+   "date": "2026-12-05",
+   "quest_id": "wave_at_a_friend",
+   "quest_cn": "向一位朋友招手"
+  },
+  {
+   "date": "2026-12-05",
+   "quest_id": "sit_at_a_bench_with_a_stranger",
+   "quest_cn": "和陌生人一起坐在长凳上"
   }
  ],
  "raw_count": 8
