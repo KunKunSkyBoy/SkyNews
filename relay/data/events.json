@@ -34,6 +34,17 @@
   },
   {
     "enabled": true,
+    "id": "wiki-activity-2027年性格测试活动-0109",
+    "type": "activity",
+    "title": "【活动】性格测试活动",
+    "start": "2026-01-09T04:00:00.000Z",
+    "end": "2026-01-23T04:00:00.000Z",
+    "source": "wiki",
+    "wikiUrl": "https://wiki.biligame.com/sky/2027%E5%B9%B4%E6%80%A7%E6%A0%BC%E6%B5%8B%E8%AF%95%E6%B4%BB%E5%8A%A8",
+    "_source": "wiki"
+  },
+  {
+    "enabled": true,
     "id": "maintenance-6b322513869d0638b7babb7b-3mfnas",
     "type": "maintenance",
     "title": "【维护】12月30日 维护",
