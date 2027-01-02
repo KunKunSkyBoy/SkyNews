@@ -12,13 +12,13 @@
   },
   {
     "enabled": true,
-    "id": "wiki-season-珍珠季-1022",
+    "id": "wiki-season-寻味季-0121",
     "type": "season",
-    "title": "【季节】珍珠季",
-    "start": "2027-10-22T04:00:00.000Z",
-    "end": "2027-01-13T04:00:00.000Z",
+    "title": "【季节】寻味季",
+    "start": "2027-01-21T04:00:00.000Z",
+    "end": "2027-12-31T04:00:00.000Z",
     "source": "wiki",
-    "wikiUrl": "https://wiki.biligame.com/sky/%E7%8F%8D%E7%8F%A0%E5%AD%A3",
+    "wikiUrl": "https://wiki.biligame.com/sky/%E5%AF%BB%E5%91%B3%E5%AD%A3",
     "_source": "wiki"
   },
   {
